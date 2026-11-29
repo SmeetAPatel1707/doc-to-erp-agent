@@ -1,0 +1,90 @@
+{
+  "case_id": "case_026",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "INV-765258",
+    "invoice_date": "2026-09-27",
+    "due_date": "2026-10-27",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "po_number": "PO-26026",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 100,
+        "unit_price": "8.95",
+        "line_total": "895.00"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity": 50,
+        "unit_price": "9.60",
+        "line_total": "480.00"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity": 10,
+        "unit_price": "4.10",
+        "line_total": "41.00"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity": 20,
+        "unit_price": "14.20",
+        "line_total": "284.00"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 5,
+        "unit_price": "2.85",
+        "line_total": "14.25"
+      }
+    ],
+    "subtotal": "1714.25",
+    "gst": "171.43",
+    "total": "1885.68"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-21608",
+    "ship_date": "2026-09-26",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "po_number": "PO-26026",
+    "invoice_number": "INV-765258",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_shipped": 50
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_shipped": 20
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 5
+      }
+    ],
+    "total_cartons": 2,
+    "gross_weight_kg": "66.2"
+  },
+  "expected_po": "PO-26026"
+}

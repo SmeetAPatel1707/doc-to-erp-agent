@@ -1,0 +1,54 @@
+{
+  "case_id": "case_001",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "INV-632084",
+    "invoice_date": "2026-11-02",
+    "due_date": "2026-12-02",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "po_number": "PO-26001",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity": 5,
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 12,
+        "unit_price": "11.40",
+        "line_total": "136.80"
+      }
+    ],
+    "subtotal": "157.30",
+    "gst": "15.73",
+    "total": "173.03"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-38140",
+    "ship_date": "2026-11-02",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "po_number": "PO-26001",
+    "invoice_number": "INV-632084",
+    "lines": [
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 12
+      }
+    ],
+    "total_cartons": 2,
+    "gross_weight_kg": "48.4"
+  },
+  "expected_po": "PO-26001"
+}

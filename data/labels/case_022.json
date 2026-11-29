@@ -1,0 +1,90 @@
+{
+  "case_id": "case_022",
+  "scenario": "short_ship",
+  "invoice": {
+    "invoice_number": "INV-803757",
+    "invoice_date": "2026-11-13",
+    "due_date": "2026-12-13",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "po_number": "PO-26022",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 100,
+        "unit_price": "11.40",
+        "line_total": "1140.00"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 20,
+        "unit_price": "18.50",
+        "line_total": "370.00"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 10,
+        "unit_price": "8.95",
+        "line_total": "89.50"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity": 20,
+        "unit_price": "14.20",
+        "line_total": "284.00"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 5,
+        "unit_price": "64.00",
+        "line_total": "320.00"
+      }
+    ],
+    "subtotal": "2203.50",
+    "gst": "220.35",
+    "total": "2423.85"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-41541",
+    "ship_date": "2026-11-12",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "po_number": "PO-26022",
+    "invoice_number": "INV-803757",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 20
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 5
+      }
+    ],
+    "total_cartons": 2,
+    "gross_weight_kg": "25.7"
+  },
+  "expected_po": "PO-26022"
+}

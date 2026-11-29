@@ -1,0 +1,54 @@
+{
+  "case_id": "case_025",
+  "scenario": "missing_po",
+  "invoice": {
+    "invoice_number": "SI-141511",
+    "invoice_date": "2026-10-15",
+    "due_date": "2026-11-14",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "po_number": null,
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity": 5,
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 5,
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      }
+    ],
+    "subtotal": "113.00",
+    "gst": "11.30",
+    "total": "124.30"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-33796",
+    "ship_date": "2026-10-14",
+    "supplier_name": "Redgum Industrial Parts",
+    "po_number": "PO-26025",
+    "invoice_number": "SI-141511",
+    "lines": [
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 5
+      }
+    ],
+    "total_cartons": 3,
+    "gross_weight_kg": "87.9"
+  },
+  "expected_po": "PO-26025"
+}

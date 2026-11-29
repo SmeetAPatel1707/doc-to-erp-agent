@@ -1,0 +1,54 @@
+{
+  "case_id": "case_038",
+  "scenario": "short_ship",
+  "invoice": {
+    "invoice_number": "SI-588529",
+    "invoice_date": "2026-10-12",
+    "due_date": "2026-11-11",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "po_number": "PO-26038",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 50,
+        "unit_price": "8.95",
+        "line_total": "447.50"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 20,
+        "unit_price": "18.50",
+        "line_total": "370.00"
+      }
+    ],
+    "subtotal": "817.50",
+    "gst": "81.75",
+    "total": "899.25"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-71124",
+    "ship_date": "2026-10-12",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "po_number": "PO-26038",
+    "invoice_number": "SI-588529",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 50
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 11
+      }
+    ],
+    "total_cartons": 9,
+    "gross_weight_kg": "24.4"
+  },
+  "expected_po": "PO-26038"
+}

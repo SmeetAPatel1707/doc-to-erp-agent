@@ -1,0 +1,90 @@
+{
+  "case_id": "case_002",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "TI-239643",
+    "invoice_date": "2026-09-15",
+    "due_date": "2026-10-15",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "po_number": "PO-26002",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 24,
+        "unit_price": "2.85",
+        "line_total": "68.40"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity": 24,
+        "unit_price": "16.90",
+        "line_total": "405.60"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity": 20,
+        "unit_price": "4.10",
+        "line_total": "82.00"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 5,
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 10,
+        "unit_price": "8.95",
+        "line_total": "89.50"
+      }
+    ],
+    "subtotal": "738.00",
+    "gst": "73.80",
+    "total": "811.80"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-47959",
+    "ship_date": "2026-09-14",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "po_number": "PO-26002",
+    "invoice_number": "TI-239643",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 24
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_shipped": 24
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_shipped": 20
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 10
+      }
+    ],
+    "total_cartons": 3,
+    "gross_weight_kg": "59.3"
+  },
+  "expected_po": "PO-26002"
+}

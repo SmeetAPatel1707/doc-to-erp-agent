@@ -1,0 +1,66 @@
+{
+  "case_id": "case_010",
+  "scenario": "missing_po",
+  "invoice": {
+    "invoice_number": "SI-917857",
+    "invoice_date": "2026-10-14",
+    "due_date": "2026-11-13",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "po_number": null,
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 50,
+        "unit_price": "8.95",
+        "line_total": "447.50"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 50,
+        "unit_price": "11.40",
+        "line_total": "570.00"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity": 50,
+        "unit_price": "16.90",
+        "line_total": "845.00"
+      }
+    ],
+    "subtotal": "1862.50",
+    "gst": "186.25",
+    "total": "2048.75"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-99204",
+    "ship_date": "2026-10-12",
+    "supplier_name": "Redgum Industrial Parts",
+    "po_number": "PO-26010",
+    "invoice_number": "SI-917857",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 50
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 50
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_shipped": 50
+      }
+    ],
+    "total_cartons": 7,
+    "gross_weight_kg": "44.7"
+  },
+  "expected_po": "PO-26010"
+}

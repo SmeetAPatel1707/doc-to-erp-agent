@@ -1,0 +1,66 @@
+{
+  "case_id": "case_009",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "SI-395625",
+    "invoice_date": "2026-09-25",
+    "due_date": "2026-10-25",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "po_number": "PO-26009",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 20,
+        "unit_price": "64.00",
+        "line_total": "1280.00"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 100,
+        "unit_price": "18.50",
+        "line_total": "1850.00"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 24,
+        "unit_price": "2.85",
+        "line_total": "68.40"
+      }
+    ],
+    "subtotal": "3198.40",
+    "gst": "319.84",
+    "total": "3518.24"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-10536",
+    "ship_date": "2026-09-25",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "po_number": "PO-26009",
+    "invoice_number": "SI-395625",
+    "lines": [
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 20
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 24
+      }
+    ],
+    "total_cartons": 7,
+    "gross_weight_kg": "58.7"
+  },
+  "expected_po": "PO-26009"
+}

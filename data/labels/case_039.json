@@ -1,0 +1,78 @@
+{
+  "case_id": "case_039",
+  "scenario": "short_ship",
+  "invoice": {
+    "invoice_number": "INV-883796",
+    "invoice_date": "2026-09-07",
+    "due_date": "2026-10-07",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "po_number": "PO-26039",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 12,
+        "unit_price": "12.75",
+        "line_total": "153.00"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity": 20,
+        "unit_price": "4.10",
+        "line_total": "82.00"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 10,
+        "unit_price": "11.40",
+        "line_total": "114.00"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 10,
+        "unit_price": "8.95",
+        "line_total": "89.50"
+      }
+    ],
+    "subtotal": "438.50",
+    "gst": "43.85",
+    "total": "482.35"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-78690",
+    "ship_date": "2026-09-06",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "po_number": "PO-26039",
+    "invoice_number": "INV-883796",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 7
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_shipped": 20
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 10
+      }
+    ],
+    "total_cartons": 6,
+    "gross_weight_kg": "17.5"
+  },
+  "expected_po": "PO-26039"
+}

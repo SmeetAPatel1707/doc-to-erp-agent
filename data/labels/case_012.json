@@ -1,0 +1,90 @@
+{
+  "case_id": "case_012",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "SI-607337",
+    "invoice_date": "2026-10-07",
+    "due_date": "2026-11-06",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "po_number": "PO-26012",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity": 20,
+        "unit_price": "1.95",
+        "line_total": "39.00"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 5,
+        "unit_price": "64.00",
+        "line_total": "320.00"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity": 5,
+        "unit_price": "14.20",
+        "line_total": "71.00"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity": 100,
+        "unit_price": "9.60",
+        "line_total": "960.00"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 20,
+        "unit_price": "11.40",
+        "line_total": "228.00"
+      }
+    ],
+    "subtotal": "1618.00",
+    "gst": "161.80",
+    "total": "1779.80"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-50875",
+    "ship_date": "2026-10-07",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "po_number": "PO-26012",
+    "invoice_number": "SI-607337",
+    "lines": [
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_shipped": 20
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 20
+      }
+    ],
+    "total_cartons": 3,
+    "gross_weight_kg": "14.4"
+  },
+  "expected_po": "PO-26012"
+}

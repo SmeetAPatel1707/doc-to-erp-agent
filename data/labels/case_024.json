@@ -1,0 +1,66 @@
+{
+  "case_id": "case_024",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "TI-580951",
+    "invoice_date": "2026-11-01",
+    "due_date": "2026-12-01",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "po_number": "PO-26024",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity": 50,
+        "unit_price": "9.60",
+        "line_total": "480.00"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 12,
+        "unit_price": "8.95",
+        "line_total": "107.40"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity": 5,
+        "unit_price": "4.10",
+        "line_total": "20.50"
+      }
+    ],
+    "subtotal": "607.90",
+    "gst": "60.79",
+    "total": "668.69"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-67731",
+    "ship_date": "2026-10-30",
+    "supplier_name": "Harbour Freight Components",
+    "po_number": "PO-26024",
+    "invoice_number": "TI-580951",
+    "lines": [
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_shipped": 50
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_shipped": 5
+      }
+    ],
+    "total_cartons": 1,
+    "gross_weight_kg": "43.3"
+  },
+  "expected_po": "PO-26024"
+}

@@ -1,0 +1,54 @@
+{
+  "case_id": "case_021",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "SI-441430",
+    "invoice_date": "2026-09-10",
+    "due_date": "2026-10-10",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "po_number": "PO-26021",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 24,
+        "unit_price": "11.40",
+        "line_total": "273.60"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 5,
+        "unit_price": "12.75",
+        "line_total": "63.75"
+      }
+    ],
+    "subtotal": "337.35",
+    "gst": "33.74",
+    "total": "371.09"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-90285",
+    "ship_date": "2026-09-08",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "po_number": "PO-26021",
+    "invoice_number": "SI-441430",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 24
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 5
+      }
+    ],
+    "total_cartons": 10,
+    "gross_weight_kg": "56.4"
+  },
+  "expected_po": "PO-26021"
+}

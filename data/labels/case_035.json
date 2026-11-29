@@ -1,0 +1,66 @@
+{
+  "case_id": "case_035",
+  "scenario": "unknown_sku",
+  "invoice": {
+    "invoice_number": "TI-356439",
+    "invoice_date": "2026-10-28",
+    "due_date": "2026-11-27",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "po_number": "PO-26035",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity": 24,
+        "unit_price": "139.00",
+        "line_total": "3336.00"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 5,
+        "unit_price": "12.75",
+        "line_total": "63.75"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 10,
+        "unit_price": "2.85",
+        "line_total": "28.50"
+      }
+    ],
+    "subtotal": "3428.25",
+    "gst": "342.83",
+    "total": "3771.08"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-74132",
+    "ship_date": "2026-10-27",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "po_number": "PO-26035",
+    "invoice_number": "TI-356439",
+    "lines": [
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_shipped": 24
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 10
+      }
+    ],
+    "total_cartons": 1,
+    "gross_weight_kg": "50.7"
+  },
+  "expected_po": "PO-26035"
+}

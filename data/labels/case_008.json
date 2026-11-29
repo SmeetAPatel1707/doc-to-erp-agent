@@ -1,0 +1,66 @@
+{
+  "case_id": "case_008",
+  "scenario": "short_ship",
+  "invoice": {
+    "invoice_number": "TI-535469",
+    "invoice_date": "2026-09-18",
+    "due_date": "2026-10-18",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "po_number": "PO-26008",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 12,
+        "unit_price": "12.75",
+        "line_total": "153.00"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity": 10,
+        "unit_price": "139.00",
+        "line_total": "1390.00"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 100,
+        "unit_price": "11.40",
+        "line_total": "1140.00"
+      }
+    ],
+    "subtotal": "2683.00",
+    "gst": "268.30",
+    "total": "2951.30"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-57024",
+    "ship_date": "2026-09-16",
+    "supplier_name": "Harbour Freight Components",
+    "po_number": "PO-26008",
+    "invoice_number": "TI-535469",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 100
+      }
+    ],
+    "total_cartons": 7,
+    "gross_weight_kg": "27.6"
+  },
+  "expected_po": "PO-26008"
+}

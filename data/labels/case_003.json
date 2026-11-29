@@ -1,0 +1,66 @@
+{
+  "case_id": "case_003",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "TI-846702",
+    "invoice_date": "2026-11-15",
+    "due_date": "2026-12-15",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "po_number": "PO-26003",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity": 50,
+        "unit_price": "4.10",
+        "line_total": "205.00"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity": 10,
+        "unit_price": "16.90",
+        "line_total": "169.00"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 12,
+        "unit_price": "64.00",
+        "line_total": "768.00"
+      }
+    ],
+    "subtotal": "1142.00",
+    "gst": "114.20",
+    "total": "1256.20"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-18229",
+    "ship_date": "2026-11-13",
+    "supplier_name": "Redgum Industrial Parts",
+    "po_number": "PO-26003",
+    "invoice_number": "TI-846702",
+    "lines": [
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_shipped": 50
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 12
+      }
+    ],
+    "total_cartons": 1,
+    "gross_weight_kg": "67.3"
+  },
+  "expected_po": "PO-26003"
+}

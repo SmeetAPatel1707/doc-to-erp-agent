@@ -1,0 +1,90 @@
+{
+  "case_id": "case_011",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "INV-694315",
+    "invoice_date": "2026-11-05",
+    "due_date": "2026-12-05",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "po_number": "PO-26011",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 10,
+        "unit_price": "2.85",
+        "line_total": "28.50"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 5,
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity": 12,
+        "unit_price": "4.10",
+        "line_total": "49.20"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 24,
+        "unit_price": "64.00",
+        "line_total": "1536.00"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 5,
+        "unit_price": "12.75",
+        "line_total": "63.75"
+      }
+    ],
+    "subtotal": "1769.95",
+    "gst": "177.00",
+    "total": "1946.95"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-29826",
+    "ship_date": "2026-11-03",
+    "supplier_name": "Harbour Freight Components",
+    "po_number": "PO-26011",
+    "invoice_number": "INV-694315",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 24
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 5
+      }
+    ],
+    "total_cartons": 2,
+    "gross_weight_kg": "41.2"
+  },
+  "expected_po": "PO-26011"
+}

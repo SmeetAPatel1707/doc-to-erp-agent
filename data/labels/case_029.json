@@ -1,0 +1,90 @@
+{
+  "case_id": "case_029",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "TI-246505",
+    "invoice_date": "2026-11-09",
+    "due_date": "2026-12-09",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "po_number": "PO-26029",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 10,
+        "unit_price": "11.40",
+        "line_total": "114.00"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity": 12,
+        "unit_price": "139.00",
+        "line_total": "1668.00"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 10,
+        "unit_price": "8.95",
+        "line_total": "89.50"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity": 100,
+        "unit_price": "14.20",
+        "line_total": "1420.00"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 50,
+        "unit_price": "18.50",
+        "line_total": "925.00"
+      }
+    ],
+    "subtotal": "4216.50",
+    "gst": "421.65",
+    "total": "4638.15"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-63044",
+    "ship_date": "2026-11-08",
+    "supplier_name": "Harbour Freight Components",
+    "po_number": "PO-26029",
+    "invoice_number": "TI-246505",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 50
+      }
+    ],
+    "total_cartons": 1,
+    "gross_weight_kg": "89.7"
+  },
+  "expected_po": "PO-26029"
+}

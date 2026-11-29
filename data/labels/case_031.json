@@ -1,0 +1,78 @@
+{
+  "case_id": "case_031",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "SI-328448",
+    "invoice_date": "2026-09-24",
+    "due_date": "2026-10-24",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "po_number": "PO-26031",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 12,
+        "unit_price": "12.75",
+        "line_total": "153.00"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 24,
+        "unit_price": "2.85",
+        "line_total": "68.40"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity": 12,
+        "unit_price": "14.20",
+        "line_total": "170.40"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity": 10,
+        "unit_price": "9.60",
+        "line_total": "96.00"
+      }
+    ],
+    "subtotal": "487.80",
+    "gst": "48.78",
+    "total": "536.58"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-56738",
+    "ship_date": "2026-09-24",
+    "supplier_name": "Harbour Freight Components",
+    "po_number": "PO-26031",
+    "invoice_number": "SI-328448",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 24
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_shipped": 10
+      }
+    ],
+    "total_cartons": 1,
+    "gross_weight_kg": "38.3"
+  },
+  "expected_po": "PO-26031"
+}

@@ -1,0 +1,78 @@
+{
+  "case_id": "case_015",
+  "scenario": "price_change",
+  "invoice": {
+    "invoice_number": "SI-482348",
+    "invoice_date": "2026-11-17",
+    "due_date": "2026-12-17",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "po_number": "PO-26015",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 20,
+        "unit_price": "8.95",
+        "line_total": "179.00"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 12,
+        "unit_price": "2.85",
+        "line_total": "34.20"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 10,
+        "unit_price": "69.12",
+        "line_total": "691.20"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity": 50,
+        "unit_price": "14.20",
+        "line_total": "710.00"
+      }
+    ],
+    "subtotal": "1614.40",
+    "gst": "161.44",
+    "total": "1775.84"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-20556",
+    "ship_date": "2026-11-17",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "po_number": "PO-26015",
+    "invoice_number": "SI-482348",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 20
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_shipped": 50
+      }
+    ],
+    "total_cartons": 2,
+    "gross_weight_kg": "27.2"
+  },
+  "expected_po": "PO-26015"
+}

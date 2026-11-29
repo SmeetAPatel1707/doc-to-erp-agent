@@ -1,0 +1,78 @@
+{
+  "case_id": "case_034",
+  "scenario": "unknown_sku",
+  "invoice": {
+    "invoice_number": "TI-816067",
+    "invoice_date": "2026-11-06",
+    "due_date": "2026-12-06",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "po_number": "PO-26034",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 100,
+        "unit_price": "11.40",
+        "line_total": "1140.00"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 100,
+        "unit_price": "8.95",
+        "line_total": "895.00"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity": 100,
+        "unit_price": "16.90",
+        "line_total": "1690.00"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 10,
+        "unit_price": "2.85",
+        "line_total": "28.50"
+      }
+    ],
+    "subtotal": "3753.50",
+    "gst": "375.35",
+    "total": "4128.85"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-94264",
+    "ship_date": "2026-11-06",
+    "supplier_name": "Redgum Industrial Parts",
+    "po_number": "PO-26034",
+    "invoice_number": "TI-816067",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 10
+      }
+    ],
+    "total_cartons": 2,
+    "gross_weight_kg": "7.1"
+  },
+  "expected_po": "PO-26034"
+}

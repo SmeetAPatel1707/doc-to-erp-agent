@@ -1,0 +1,54 @@
+{
+  "case_id": "case_005",
+  "scenario": "missing_po",
+  "invoice": {
+    "invoice_number": "INV-612714",
+    "invoice_date": "2026-09-18",
+    "due_date": "2026-10-18",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "po_number": null,
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 10,
+        "unit_price": "11.40",
+        "line_total": "114.00"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity": 100,
+        "unit_price": "139.00",
+        "line_total": "13900.00"
+      }
+    ],
+    "subtotal": "14014.00",
+    "gst": "1401.40",
+    "total": "15415.40"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-65272",
+    "ship_date": "2026-09-18",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "po_number": "PO-26005",
+    "invoice_number": "INV-612714",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_shipped": 100
+      }
+    ],
+    "total_cartons": 11,
+    "gross_weight_kg": "11.9"
+  },
+  "expected_po": "PO-26005"
+}

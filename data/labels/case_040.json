@@ -1,0 +1,78 @@
+{
+  "case_id": "case_040",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "SI-525112",
+    "invoice_date": "2026-09-28",
+    "due_date": "2026-10-28",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "po_number": "PO-26040",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 5,
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 10,
+        "unit_price": "12.75",
+        "line_total": "127.50"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 5,
+        "unit_price": "64.00",
+        "line_total": "320.00"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity": 20,
+        "unit_price": "139.00",
+        "line_total": "2780.00"
+      }
+    ],
+    "subtotal": "3320.00",
+    "gst": "332.00",
+    "total": "3652.00"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-49577",
+    "ship_date": "2026-09-26",
+    "supplier_name": "Redgum Industrial Parts",
+    "po_number": "PO-26040",
+    "invoice_number": "SI-525112",
+    "lines": [
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_shipped": 20
+      }
+    ],
+    "total_cartons": 3,
+    "gross_weight_kg": "46.6"
+  },
+  "expected_po": "PO-26040"
+}

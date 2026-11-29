@@ -1,0 +1,66 @@
+{
+  "case_id": "case_014",
+  "scenario": "price_change",
+  "invoice": {
+    "invoice_number": "TI-950931",
+    "invoice_date": "2026-10-23",
+    "due_date": "2026-11-22",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "po_number": "PO-26014",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity": 24,
+        "unit_price": "9.60",
+        "line_total": "230.40"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 100,
+        "unit_price": "20.72",
+        "line_total": "2072.00"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 24,
+        "unit_price": "11.40",
+        "line_total": "273.60"
+      }
+    ],
+    "subtotal": "2576.00",
+    "gst": "257.60",
+    "total": "2833.60"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-35578",
+    "ship_date": "2026-10-23",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "po_number": "PO-26014",
+    "invoice_number": "TI-950931",
+    "lines": [
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_shipped": 24
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 24
+      }
+    ],
+    "total_cartons": 7,
+    "gross_weight_kg": "79.7"
+  },
+  "expected_po": "PO-26014"
+}

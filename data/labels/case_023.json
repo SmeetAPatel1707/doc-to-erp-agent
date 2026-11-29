@@ -1,0 +1,78 @@
+{
+  "case_id": "case_023",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "INV-800273",
+    "invoice_date": "2026-09-30",
+    "due_date": "2026-10-30",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "po_number": "PO-26023",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity": 10,
+        "unit_price": "1.95",
+        "line_total": "19.50"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity": 50,
+        "unit_price": "14.20",
+        "line_total": "710.00"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 5,
+        "unit_price": "8.95",
+        "line_total": "44.75"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 20,
+        "unit_price": "12.75",
+        "line_total": "255.00"
+      }
+    ],
+    "subtotal": "1029.25",
+    "gst": "102.93",
+    "total": "1132.18"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-39322",
+    "ship_date": "2026-09-30",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "po_number": "PO-26023",
+    "invoice_number": "INV-800273",
+    "lines": [
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_shipped": 10
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_shipped": 50
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 20
+      }
+    ],
+    "total_cartons": 12,
+    "gross_weight_kg": "48.1"
+  },
+  "expected_po": "PO-26023"
+}

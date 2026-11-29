@@ -1,0 +1,78 @@
+{
+  "case_id": "case_006",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "TI-796414",
+    "invoice_date": "2026-10-24",
+    "due_date": "2026-11-23",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "po_number": "PO-26006",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity": 5,
+        "unit_price": "16.90",
+        "line_total": "84.50"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 100,
+        "unit_price": "12.75",
+        "line_total": "1275.00"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 5,
+        "unit_price": "8.95",
+        "line_total": "44.75"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 12,
+        "unit_price": "64.00",
+        "line_total": "768.00"
+      }
+    ],
+    "subtotal": "2172.25",
+    "gst": "217.23",
+    "total": "2389.48"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-18519",
+    "ship_date": "2026-10-24",
+    "supplier_name": "Redgum Industrial Parts",
+    "po_number": "PO-26006",
+    "invoice_number": "TI-796414",
+    "lines": [
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 12
+      }
+    ],
+    "total_cartons": 12,
+    "gross_weight_kg": "75.8"
+  },
+  "expected_po": "PO-26006"
+}

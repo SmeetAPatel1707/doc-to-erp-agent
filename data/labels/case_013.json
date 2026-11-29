@@ -1,0 +1,66 @@
+{
+  "case_id": "case_013",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "TI-128356",
+    "invoice_date": "2026-11-15",
+    "due_date": "2026-12-15",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "po_number": "PO-26013",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 24,
+        "unit_price": "11.40",
+        "line_total": "273.60"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 12,
+        "unit_price": "2.85",
+        "line_total": "34.20"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 10,
+        "unit_price": "18.50",
+        "line_total": "185.00"
+      }
+    ],
+    "subtotal": "492.80",
+    "gst": "49.28",
+    "total": "542.08"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-79220",
+    "ship_date": "2026-11-14",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "po_number": "PO-26013",
+    "invoice_number": "TI-128356",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 24
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 10
+      }
+    ],
+    "total_cartons": 11,
+    "gross_weight_kg": "13.3"
+  },
+  "expected_po": "PO-26013"
+}

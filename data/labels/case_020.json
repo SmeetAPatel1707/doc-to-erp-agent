@@ -1,0 +1,54 @@
+{
+  "case_id": "case_020",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "TI-682423",
+    "invoice_date": "2026-11-11",
+    "due_date": "2026-12-11",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "po_number": "PO-26020",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 12,
+        "unit_price": "11.40",
+        "line_total": "136.80"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 50,
+        "unit_price": "2.85",
+        "line_total": "142.50"
+      }
+    ],
+    "subtotal": "279.30",
+    "gst": "27.93",
+    "total": "307.23"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-73240",
+    "ship_date": "2026-11-11",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "po_number": "PO-26020",
+    "invoice_number": "TI-682423",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 50
+      }
+    ],
+    "total_cartons": 9,
+    "gross_weight_kg": "9.8"
+  },
+  "expected_po": "PO-26020"
+}

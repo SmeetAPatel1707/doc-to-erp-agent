@@ -1,0 +1,78 @@
+{
+  "case_id": "case_028",
+  "scenario": "price_change",
+  "invoice": {
+    "invoice_number": "TI-630216",
+    "invoice_date": "2026-09-30",
+    "due_date": "2026-10-30",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "po_number": "PO-26028",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 12,
+        "unit_price": "13.39",
+        "line_total": "160.68"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 100,
+        "unit_price": "11.40",
+        "line_total": "1140.00"
+      },
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity": 5,
+        "unit_price": "1.95",
+        "line_total": "9.75"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity": 12,
+        "unit_price": "14.20",
+        "line_total": "170.40"
+      }
+    ],
+    "subtotal": "1480.83",
+    "gst": "148.08",
+    "total": "1628.91"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-82227",
+    "ship_date": "2026-09-30",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "po_number": "PO-26028",
+    "invoice_number": "TI-630216",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_shipped": 12
+      }
+    ],
+    "total_cartons": 9,
+    "gross_weight_kg": "52.6"
+  },
+  "expected_po": "PO-26028"
+}

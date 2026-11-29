@@ -1,0 +1,66 @@
+{
+  "case_id": "case_032",
+  "scenario": "short_ship",
+  "invoice": {
+    "invoice_number": "TI-143690",
+    "invoice_date": "2026-10-15",
+    "due_date": "2026-11-14",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "po_number": "PO-26032",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity": 5,
+        "unit_price": "18.50",
+        "line_total": "92.50"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity": 12,
+        "unit_price": "11.40",
+        "line_total": "136.80"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 100,
+        "unit_price": "2.85",
+        "line_total": "285.00"
+      }
+    ],
+    "subtotal": "514.30",
+    "gst": "51.43",
+    "total": "565.73"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-61639",
+    "ship_date": "2026-10-15",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "po_number": "PO-26032",
+    "invoice_number": "TI-143690",
+    "lines": [
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_shipped": 4
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 100
+      }
+    ],
+    "total_cartons": 5,
+    "gross_weight_kg": "35.1"
+  },
+  "expected_po": "PO-26032"
+}

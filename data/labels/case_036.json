@@ -1,0 +1,54 @@
+{
+  "case_id": "case_036",
+  "scenario": "price_change",
+  "invoice": {
+    "invoice_number": "TI-893186",
+    "invoice_date": "2026-09-18",
+    "due_date": "2026-10-18",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "po_number": "PO-26036",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity": 12,
+        "unit_price": "9.67",
+        "line_total": "116.04"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity": 100,
+        "unit_price": "12.75",
+        "line_total": "1275.00"
+      }
+    ],
+    "subtotal": "1391.04",
+    "gst": "139.10",
+    "total": "1530.14"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-36898",
+    "ship_date": "2026-09-18",
+    "supplier_name": "Redgum Industrial Parts",
+    "po_number": "PO-26036",
+    "invoice_number": "TI-893186",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_shipped": 100
+      }
+    ],
+    "total_cartons": 12,
+    "gross_weight_kg": "70.5"
+  },
+  "expected_po": "PO-26036"
+}

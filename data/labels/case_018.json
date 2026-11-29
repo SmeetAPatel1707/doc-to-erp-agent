@@ -1,0 +1,54 @@
+{
+  "case_id": "case_018",
+  "scenario": "price_change",
+  "invoice": {
+    "invoice_number": "INV-129353",
+    "invoice_date": "2026-09-23",
+    "due_date": "2026-10-23",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "po_number": "PO-26018",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 5,
+        "unit_price": "3.08",
+        "line_total": "15.40"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 24,
+        "unit_price": "64.00",
+        "line_total": "1536.00"
+      }
+    ],
+    "subtotal": "1551.40",
+    "gst": "155.14",
+    "total": "1706.54"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-43008",
+    "ship_date": "2026-09-23",
+    "supplier_name": "Redgum Industrial Parts",
+    "po_number": "PO-26018",
+    "invoice_number": "INV-129353",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 5
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 24
+      }
+    ],
+    "total_cartons": 5,
+    "gross_weight_kg": "55.3"
+  },
+  "expected_po": "PO-26018"
+}

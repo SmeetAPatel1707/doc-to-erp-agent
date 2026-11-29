@@ -1,0 +1,1186 @@
+[
+  {
+    "po_number": "PO-26001",
+    "order_date": "2026-10-21",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "lines": [
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 5,
+        "unit_price": "4.10"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 12,
+        "unit_price": "11.40"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26002",
+    "order_date": "2026-09-12",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 24,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_ordered": 24,
+        "unit_price": "16.90"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 20,
+        "unit_price": "4.10"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 5,
+        "unit_price": "18.50"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 10,
+        "unit_price": "8.95"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26003",
+    "order_date": "2026-11-11",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 50,
+        "unit_price": "4.10"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_ordered": 10,
+        "unit_price": "16.90"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 12,
+        "unit_price": "64.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26004",
+    "order_date": "2026-11-08",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "lines": [
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 12,
+        "unit_price": "9.60"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 10,
+        "unit_price": "12.75"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_ordered": 100,
+        "unit_price": "16.90"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 10,
+        "unit_price": "64.00"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 50,
+        "unit_price": "8.95"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26005",
+    "order_date": "2026-09-10",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 10,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 100,
+        "unit_price": "139.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26006",
+    "order_date": "2026-10-14",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_ordered": 5,
+        "unit_price": "16.90"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 100,
+        "unit_price": "12.75"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 5,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 12,
+        "unit_price": "64.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26007",
+    "order_date": "2026-10-28",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 20,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 12,
+        "unit_price": "139.00"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 10,
+        "unit_price": "9.60"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 24,
+        "unit_price": "2.85"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26008",
+    "order_date": "2026-09-11",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 12,
+        "unit_price": "12.75"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 10,
+        "unit_price": "139.00"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 100,
+        "unit_price": "11.40"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26009",
+    "order_date": "2026-09-20",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "lines": [
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 20,
+        "unit_price": "64.00"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 100,
+        "unit_price": "18.50"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 24,
+        "unit_price": "2.85"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26010",
+    "order_date": "2026-10-11",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 50,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 50,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_ordered": 50,
+        "unit_price": "16.90"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26011",
+    "order_date": "2026-11-01",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 10,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 5,
+        "unit_price": "18.50"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 12,
+        "unit_price": "4.10"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 24,
+        "unit_price": "64.00"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 5,
+        "unit_price": "12.75"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26012",
+    "order_date": "2026-09-27",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "lines": [
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_ordered": 20,
+        "unit_price": "1.95"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 5,
+        "unit_price": "64.00"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 5,
+        "unit_price": "14.20"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 100,
+        "unit_price": "9.60"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 20,
+        "unit_price": "11.40"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26013",
+    "order_date": "2026-11-01",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 24,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 12,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 10,
+        "unit_price": "18.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26014",
+    "order_date": "2026-10-17",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "lines": [
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 24,
+        "unit_price": "9.60"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 100,
+        "unit_price": "18.50"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 24,
+        "unit_price": "11.40"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26015",
+    "order_date": "2026-11-03",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 20,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 12,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 10,
+        "unit_price": "64.00"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 50,
+        "unit_price": "14.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26016",
+    "order_date": "2026-09-27",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "lines": [
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_ordered": 100,
+        "unit_price": "16.90"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 50,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 5,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 100,
+        "unit_price": "12.75"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 50,
+        "unit_price": "9.60"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26017",
+    "order_date": "2026-10-21",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "lines": [
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 5,
+        "unit_price": "139.00"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 10,
+        "unit_price": "4.10"
+      },
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_ordered": 24,
+        "unit_price": "1.95"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_ordered": 20,
+        "unit_price": "16.90"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 100,
+        "unit_price": "11.40"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26018",
+    "order_date": "2026-09-17",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 5,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 24,
+        "unit_price": "64.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26019",
+    "order_date": "2026-10-04",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_ordered": 100,
+        "unit_price": "1.95"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 24,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 10,
+        "unit_price": "9.60"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 24,
+        "unit_price": "12.75"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 10,
+        "unit_price": "139.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26020",
+    "order_date": "2026-10-31",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 12,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 50,
+        "unit_price": "2.85"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26021",
+    "order_date": "2026-09-06",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 24,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 5,
+        "unit_price": "12.75"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26022",
+    "order_date": "2026-11-05",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 100,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 20,
+        "unit_price": "18.50"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 10,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 20,
+        "unit_price": "14.20"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 5,
+        "unit_price": "64.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26023",
+    "order_date": "2026-09-20",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "lines": [
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_ordered": 10,
+        "unit_price": "1.95"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 50,
+        "unit_price": "14.20"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 5,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 20,
+        "unit_price": "12.75"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26024",
+    "order_date": "2026-10-24",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "lines": [
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 50,
+        "unit_price": "9.60"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 12,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 5,
+        "unit_price": "4.10"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26025",
+    "order_date": "2026-10-08",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 5,
+        "unit_price": "4.10"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 5,
+        "unit_price": "18.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26026",
+    "order_date": "2026-09-20",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 100,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 50,
+        "unit_price": "9.60"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 10,
+        "unit_price": "4.10"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 20,
+        "unit_price": "14.20"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 5,
+        "unit_price": "2.85"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26027",
+    "order_date": "2026-09-16",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "lines": [
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 24,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 10,
+        "unit_price": "9.60"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 5,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 24,
+        "unit_price": "139.00"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 50,
+        "unit_price": "14.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26028",
+    "order_date": "2026-09-27",
+    "supplier_name": "BluePeak Electrical Wholesale",
+    "supplier_abn": "86 605 210 774",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 12,
+        "unit_price": "12.75"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 100,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_ordered": 5,
+        "unit_price": "1.95"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 12,
+        "unit_price": "14.20"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26029",
+    "order_date": "2026-10-26",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 10,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 12,
+        "unit_price": "139.00"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 10,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 100,
+        "unit_price": "14.20"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 50,
+        "unit_price": "18.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26030",
+    "order_date": "2026-11-20",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "lines": [
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 50,
+        "unit_price": "139.00"
+      },
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_ordered": 100,
+        "unit_price": "1.95"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 20,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 100,
+        "unit_price": "4.10"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26031",
+    "order_date": "2026-09-21",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 12,
+        "unit_price": "12.75"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 24,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 12,
+        "unit_price": "14.20"
+      },
+      {
+        "sku": "NUT-M10",
+        "description": "Hex nut M10 (box of 100)",
+        "quantity_ordered": 10,
+        "unit_price": "9.60"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26032",
+    "order_date": "2026-10-06",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "lines": [
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 5,
+        "unit_price": "18.50"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 12,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 100,
+        "unit_price": "2.85"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26033",
+    "order_date": "2026-11-14",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "lines": [
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 100,
+        "unit_price": "64.00"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_ordered": 12,
+        "unit_price": "16.90"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 50,
+        "unit_price": "139.00"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26034",
+    "order_date": "2026-10-25",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 100,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 100,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_ordered": 100,
+        "unit_price": "16.90"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26035",
+    "order_date": "2026-10-17",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "lines": [
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 24,
+        "unit_price": "139.00"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 5,
+        "unit_price": "12.75"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26036",
+    "order_date": "2026-09-12",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 12,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 100,
+        "unit_price": "12.75"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26037",
+    "order_date": "2026-09-10",
+    "supplier_name": "Harbour Freight Components",
+    "supplier_abn": "12 004 044 937",
+    "lines": [
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 24,
+        "unit_price": "64.00"
+      },
+      {
+        "sku": "BLT-M10",
+        "description": "Hex bolt M10 x 50 (box of 50)",
+        "quantity_ordered": 10,
+        "unit_price": "14.20"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_ordered": 12,
+        "unit_price": "2.85"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 12,
+        "unit_price": "18.50"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 50,
+        "unit_price": "4.10"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26038",
+    "order_date": "2026-10-05",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "lines": [
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 50,
+        "unit_price": "8.95"
+      },
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 20,
+        "unit_price": "18.50"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26039",
+    "order_date": "2026-09-03",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "lines": [
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 12,
+        "unit_price": "12.75"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_ordered": 20,
+        "unit_price": "4.10"
+      },
+      {
+        "sku": "GLV-NIT",
+        "description": "Nitrile gloves L (box of 100)",
+        "quantity_ordered": 10,
+        "unit_price": "11.40"
+      },
+      {
+        "sku": "HVL-VST",
+        "description": "Hi-vis vest, class D/N, L",
+        "quantity_ordered": 10,
+        "unit_price": "8.95"
+      }
+    ]
+  },
+  {
+    "po_number": "PO-26040",
+    "order_date": "2026-09-15",
+    "supplier_name": "Redgum Industrial Parts",
+    "supplier_abn": "74 172 177 893",
+    "lines": [
+      {
+        "sku": "PLT-WRP",
+        "description": "Pallet stretch wrap 500mm",
+        "quantity_ordered": 5,
+        "unit_price": "18.50"
+      },
+      {
+        "sku": "SWT-DBL",
+        "description": "Double power point, white",
+        "quantity_ordered": 10,
+        "unit_price": "12.75"
+      },
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_ordered": 5,
+        "unit_price": "64.00"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_ordered": 20,
+        "unit_price": "139.00"
+      }
+    ]
+  }
+]

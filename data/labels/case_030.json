@@ -1,0 +1,78 @@
+{
+  "case_id": "case_030",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "TI-395628",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "supplier_abn": "51 824 753 556",
+    "po_number": "PO-26030",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity": 50,
+        "unit_price": "139.00",
+        "line_total": "6950.00"
+      },
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity": 100,
+        "unit_price": "1.95",
+        "line_total": "195.00"
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity": 20,
+        "unit_price": "2.85",
+        "line_total": "57.00"
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity": 100,
+        "unit_price": "4.10",
+        "line_total": "410.00"
+      }
+    ],
+    "subtotal": "7612.00",
+    "gst": "761.20",
+    "total": "8373.20"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-88483",
+    "ship_date": "2026-12-01",
+    "supplier_name": "Coastline Packaging Pty Ltd",
+    "po_number": "PO-26030",
+    "invoice_number": "TI-395628",
+    "lines": [
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_shipped": 50
+      },
+      {
+        "sku": "TPE-48C",
+        "description": "Packing tape 48mm clear (roll)",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "CTN-400",
+        "description": "Shipping carton 400x300x300",
+        "quantity_shipped": 20
+      },
+      {
+        "sku": "CTN-600",
+        "description": "Shipping carton 600x400x400",
+        "quantity_shipped": 100
+      }
+    ],
+    "total_cartons": 12,
+    "gross_weight_kg": "34"
+  },
+  "expected_po": "PO-26030"
+}

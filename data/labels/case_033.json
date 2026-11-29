@@ -1,0 +1,66 @@
+{
+  "case_id": "case_033",
+  "scenario": "clean",
+  "invoice": {
+    "invoice_number": "INV-397980",
+    "invoice_date": "2026-11-24",
+    "due_date": "2026-12-24",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "supplier_abn": "33 102 417 032",
+    "po_number": "PO-26033",
+    "currency": "AUD",
+    "lines": [
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity": 100,
+        "unit_price": "64.00",
+        "line_total": "6400.00"
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity": 12,
+        "unit_price": "16.90",
+        "line_total": "202.80"
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity": 50,
+        "unit_price": "139.00",
+        "line_total": "6950.00"
+      }
+    ],
+    "subtotal": "13552.80",
+    "gst": "1355.28",
+    "total": "14908.08"
+  },
+  "packing_list": {
+    "packing_list_number": "PL-91095",
+    "ship_date": "2026-11-22",
+    "supplier_name": "Southern Cross Hardware Supplies",
+    "po_number": "PO-26033",
+    "invoice_number": "INV-397980",
+    "lines": [
+      {
+        "sku": "FLT-ANT",
+        "description": "Anti-fatigue floor mat 900x600",
+        "quantity_shipped": 100
+      },
+      {
+        "sku": "LBL-4X6",
+        "description": "Thermal labels 4x6 (roll of 500)",
+        "quantity_shipped": 12
+      },
+      {
+        "sku": "CBL-25T",
+        "description": "TPS cable 2.5mm twin & earth (100m)",
+        "quantity_shipped": 50
+      }
+    ],
+    "total_cartons": 3,
+    "gross_weight_kg": "8.4"
+  },
+  "expected_po": "PO-26033"
+}
