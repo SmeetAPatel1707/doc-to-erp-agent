@@ -3,7 +3,7 @@
 An AI agent that reads supplier invoices and packing lists, checks them against purchase orders,
 and enters them into an inventory system. Anything it is unsure about goes to a person for approval.
 
-> 🚧 Work in progress. Week 1 of 8.
+> 🚧 Work in progress. Week 2 of 8.
 
 ## The problem
 
@@ -44,8 +44,29 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
 python scripts/generate_samples.py --cases 40 --seed 7   # make test documents
-pytest                                                   # check everything is valid
+pytest                                                   # check schemas and samples
+
+python manage.py migrate                                 # create the database
+python manage.py load_purchase_orders                    # load the 40 fake POs
+python manage.py test inventory                          # API tests
+python manage.py runserver                               # http://127.0.0.1:8000/api/
 ```
+
+## Inventory API
+
+| Method | URL | What it does |
+|---|---|---|
+| GET | `/api/purchase-orders/PO-26001/` | one PO with its lines |
+| GET | `/api/purchase-orders/?supplier=<name>` | POs for a supplier |
+| GET | `/api/products/CTN-400/` | product + stock on hand |
+| POST | `/api/invoices/` | create an invoice (status `pending_review`) |
+| GET | `/api/invoices/?status=pending_review` | the review queue |
+| POST | `/api/invoices/<id>/approve/` | add stock, record movements, update PO status |
+| POST | `/api/invoices/<id>/reject/` | reject with `{"reason": "..."}` |
+| GET | `/api/stock-movements/` | stock history |
+
+Built-in safety rules: no duplicate invoices per supplier, totals must add up,
+unknown SKUs block approval, and approval runs in one database transaction.
 
 ## Test data
 

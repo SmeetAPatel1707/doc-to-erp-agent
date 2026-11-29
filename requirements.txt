@@ -2,3 +2,5 @@ reportlab>=4.0
 pydantic>=2.6
 pdfplumber>=0.11
 pytest>=8.0
+Django>=5.2
+djangorestframework>=3.16
